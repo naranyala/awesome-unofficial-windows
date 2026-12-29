@@ -147,6 +147,7 @@ Community-repackaged Windows images with performance, privacy, or UI changes pre
 - [windows_hardening](https://github.com/0x6d69636b/windows_hardening) - Maintained list of Windows hardening settings with Group Policy and registry exports.
 - [StevenBlack/hosts](https://github.com/StevenBlack/hosts) - Consolidated hosts file blocking ad, malware, and porn domains — drop-in for `C:\Windows\System32\drivers\etc\hosts`.
 - [Sandboxie-Plus](https://github.com/sandboxie-plus/Sandboxie) - Open-source sandbox that runs untrusted programs in an isolated container instead of on the real system.
+- [ZeroLog Policy Converter](https://github.com/ZerologCH/policy-converter) - Local-first Rust/WASM Windows GPO to Intune and PowerShell DSC converter with RSoP regression checks.
 
 ## System Utilities
 
